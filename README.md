@@ -2,9 +2,10 @@
 
 Peewee is a simple and small ORM. It has few (but expressive) concepts, making it easy to learn and intuitive to use.
 
-For more information, see the original repository: https://github.com/coleifer/peewee
-
----
+* a small, expressive ORM
+* written in python with support for versions 3.8+
+* supports sqlite, mysql, mariadb, postgresql and cockroachdb
+* tons of [extensions](https://docs.peewee-orm.com/en/latest/peewee/playhouse.html#extensions)
 
 ## Related Projects
 
